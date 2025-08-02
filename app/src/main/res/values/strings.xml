@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AppLogin</string>
+    <string name="hint_usuario">Usuario</string>
+    <string name="hint_contrasena">Contraseña</string>
+    <string name="text_recordarme">Recordarme</string>
+    <string name="text_btn_login">INICIAR SESIÓN</string>
+    <string name="bienvenido">Bienvenido</string>
+    <string name="volver_login">Volver al login</string>
+    <string name="cerrar_app">Cerrar App</string>
+    <string name="confirmacion">Confirmación</string>
+    <string name="mensaje_volver">¿Quiere volver al login?</string>
+    <string name="mensaje_salir">¿Desea salir de la app?</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+    <string name="sesion_cerrada">Sesión cerrada</string>
+    <string name="campos_incompletos">Completa todos los campos</string>
+
+</resources>
